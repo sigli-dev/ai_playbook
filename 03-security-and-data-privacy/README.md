@@ -27,8 +27,9 @@ A useful gut check:
 
 1. [Data Boundaries & Transmission](data-boundaries-and-transmission.md)
 2. [Secrets, Credentials & Environment Variables](secrets-credentials-environment-variables.md)
-3. [AI Output Risks](ai-output-risks.md)
-4. [Incident Response](incident-response.md)
+3. [Restricting AI Access to Sensitive Files](restricting-ai-access-to-files.md)
+4. [AI Output Risks](ai-output-risks.md)
+5. [Incident Response](incident-response.md)
 
 ---
 
