@@ -30,6 +30,22 @@ This is the "Agentic Era" frontier. Tools like **Cursor (Composer)**, **Devin**,
 - **The Intelligence:** **Agentic Loops & MCP.** These tools use the **Model Context Protocol** to "see" your entire repository and interact with your OS.
 - **The Developer’s Role:** **The Tech Lead.** You define the **Intent**, provide the **Constraints**, and **Verify** the final output. You move from writing code to orchestrating results.
 
+### Tier 4: The Reasoners (Large Reasoning Models)
+
+This tier moves beyond "System 1" (fast/intuitive) token prediction to "System 2" (slow/analytical) logic.
+
+- **What they do:** Solve complex, multi-step logic puzzles and generate robust code by utilizing **Thinking Tokens** to deliberate internally before responding.
+- **The Intelligence:** Latent thought and internal monologues that allow the model to "show its work".
+- **The Developer’s Role:** **The Auditor of Logic Traces.** You verify the AI's hidden reasoning paths to ensure they are free from logical fallacies or "deceptive alignment".
+
+### Tier 5: The Embodied Agents (Physical AI)
+
+The peak of the hierarchy where AI interacts directly with physical systems.
+
+- **What they do:** Power robotics, drones, and autonomous vehicles by simulating 3D causal dynamics.
+- **The Intelligence:** **World Models** grounded in common-sense physics (space, time, and cause-and-effect) rather than just linguistic patterns.
+- **The Developer’s Role:** **The Causal Engineer.** You define physical safety parameters and guide the system through real-world environmental constraints.
+
 ---
 
 ### 📊 Comparison of AI Tiers
@@ -52,3 +68,4 @@ As you grow in this company, your relationship with these tools should evolve:
 3. **Senior Level:** Mastering **Tier 3** (Orchestration). You learn to break complex business requirements into small, "digestible" intents that an Agent can execute flawlessly.
 
 > **Note:** "Don't get stuck at the 'Autocomplete' level. Speeding up your typing is a linear gain; mastering orchestration is an exponential gain."
+

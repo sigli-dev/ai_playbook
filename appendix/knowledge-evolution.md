@@ -30,6 +30,22 @@ We have moved from **Searching** for information to **Synthesizing** it. Knowled
 - **The Friction:** Low. You no longer search for a generic algorithm; you provide your data structure and ask the AI to "implement a stable sort for this specific object."
 - **The Skill:** **Contextual Curation.** The ability to provide the AI with the right documentation, constraints, and business logic to generate a bespoke solution.
 
+### 4. The Reasoning Era: Latent Thought (2025 – 2026)
+
+We are moving beyond simple token synthesis to **Latent Reasoning**. Knowledge is no longer just "retrieved"; it is "deliberated."
+
+- **The Medium:** Large Reasoning Models (LRMs) and "Thinking Tokens."
+- **The Friction:** Verification of the "Internal Monologue"—auditing the hidden logical steps the AI takes before it answers.
+- **The Skill:** **Logical Decomposition.** The ability to break high-level business goals into verifiable sub-steps that a reasoning engine can execute.
+
+### 5. The Physical Era: World Models (2026 – Future)
+
+Knowledge is moving from digital text to **Sensory Grounding**. AI is learning the way children do: through observation of physical reality.
+
+- **The Medium:** World Models and Physical AI (Robotics/Autonomous Systems).
+- **The Friction:** Data Collection. Moving from "scraping the web" to capturing stereoscopic vision and causal dynamics (how objects interact).
+- **The Skill:** **Causal Prompting.** Designing intents that account for real-world physics, space, and time rather than just linguistic patterns.
+
 ---
 
 ### 🧠 The Mental Model Shift note
