@@ -1,4 +1,4 @@
-# Section 7 — Contribution & Growth
+# Section 6 — Contribution & Growth
 
 This section explains how to contribute to the playbook — whether that means proposing changes to the main content or sharing a personal experience with AI.
 
@@ -13,5 +13,6 @@ The following people are responsible for reviewing and approving contributions:
 
 | Role | Name |
 |------|------|
-| Playbook owner | *TBD* |
-| Content reviewer | *TBD* |
+| Playbook owner | Ilya Rucavitcyn |
+| Content reviewer | Ivan Kuzmich |
+| Content reviewer | Vlad Gulik |

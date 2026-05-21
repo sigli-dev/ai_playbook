@@ -7,5 +7,5 @@
 | 3   | [Security & Data Privacy](03-security-and-data-privacy/README.md)        |
 | 4   | [Getting Started & Tooling](04-getting-started-and-tooling/README.md)    |
 | 5   | [Working with AI](05-working-with-ai/README.md)                          |
-| 6   | [Community & Growth](06-community-and-growth/README.md)                  |
+| 6   | [Contribution & Growth](06-contribution-and-growth/README.md)            |
 | —   | [Appendix](appendix/README.md)                                           |
