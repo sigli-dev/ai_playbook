@@ -1,3 +1,13 @@
 # Tool Access, Environment Setup & Project Configuration
 
-*To be written.*
+## Getting access
+
+### Claude
+
+1. Request access from your mentor or Department Head. Whether you get it depends on the project purpose and the client's policies — not every engagement allows it.
+2. If approved, the Admin adds your corporate email to the Claude team. On some client engagements, the client handles this step themselves.
+3. Once added, install the tools following the official setup documentation — Claude Desktop and Claude Code each have their own setup guides on the Anthropic website.
+
+### GitHub Copilot and Codex CLI
+
+These aren't company-provisioned. If you want to use them, set them up on your own — GitHub Copilot through your GitHub account settings, Codex CLI via the OpenAI platform.
