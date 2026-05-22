@@ -127,11 +127,3 @@ Your AI tool usage should evolve with your career:
 2. **Configure linting:** ESLint with recommended rules
 3. **Experiment with Orchestrators:** Try Cursor Composer for multi-file tasks
 4. **Review outputs:** Always verify AI-generated code before committing
-
----
-
-## Cross-References
-
-- [Key Concepts](key-concepts.md) — MCP, tokens, context windows
-- [AI Development Workflow](ai-development-workflow.md) — Integration across lifecycle
-- [Appendix: Classification of AI Tools](../appendix/classification-of-ai-tools.md) — Detailed tier comparisons

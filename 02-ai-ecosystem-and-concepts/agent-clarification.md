@@ -153,11 +153,3 @@ When refinement is needed:
    ```
    Use null-object pattern (return null, not throw)
    ```
-
----
-
-## Cross-References
-
-- [AI Tools Landscape](ai-tools-landscape.md)
-- [AI Development Workflow](ai-development-workflow.md)
-- [Code Generation Guide](code-generation-guide.md)

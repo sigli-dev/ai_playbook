@@ -10,4 +10,7 @@
 
 ### GitHub Copilot and Codex CLI
 
-These aren't company-provisioned. If you want to use them, set them up on your own — GitHub Copilot through your GitHub account settings, Codex CLI via the OpenAI platform.
+These aren't company-provisioned. If you want to use them, set them up on your own:
+
+- **GitHub Copilot** — requires a paid individual plan or an organization seat. Set up at [github.com/settings/copilot](https://github.com/settings/copilot). Install the extension for VS Code or JetBrains from the IDE's marketplace.
+- **Codex CLI** — requires an OpenAI account with API credits (usage-based billing, not a flat subscription). Set up at [platform.openai.com](https://platform.openai.com), then follow the install instructions at [github.com/openai/codex](https://github.com/openai/codex).

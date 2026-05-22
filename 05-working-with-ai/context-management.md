@@ -27,7 +27,7 @@ Three things shifted in 2024–2025.
 
 **Agentic tools run loops.** Claude Code or Cursor doesn't send one message to the model. It runs 20, 50, 100+ steps, each one appending tool output to the window. Your typed instruction is a small fraction of what the model sees by step 30. The rest is exploration noise, file dumps, stack traces, and the model's own previous attempts.
 
-**Long contexts aren't free.** Anthropic and Google shipped 200K–1M token windows, which created the fantasy that you could stuff anything in. Chroma's [July 2025 "Context Rot" study](https://www.trychroma.com/research/context-rot) tested 18 frontier models and found performance degrades at *every* length increment — not just near the limit. The older "Lost in the Middle" finding (Liu et al., 2023) extends: models attend well to the beginning and end of context, and the middle gets fuzzy. A 2025 follow-up showed length alone degrades performance 13–85%, even when the "filler" is whitespace.
+**Long contexts aren't free.** Anthropic and Google shipped 200K–1M token windows, which created the fantasy that you could stuff anything in. Chroma's [July 2025 "Context Rot" study](https://www.trychroma.com/research/context-rot) tested 18 frontier models and found performance degrades at *every* length increment — not just near the limit. The older "Lost in the Middle" finding (Liu et al., 2023) extends: models attend well to the beginning and end of context, and the middle gets fuzzy.
 
 **Multi-agent work introduces isolation problems.** Subagents have their own windows. What you pass between them — and in what shape — determines whether the system works or drifts.
 
@@ -105,7 +105,7 @@ The ones that actually catch people:
 
 **Putting high-change data at the top of system prompts.** A timestamp with second precision at the start of your CLAUDE.md kills cache hits on every message. Anything that changes frequently belongs later in the prompt, not first.
 
-**Confusing context length with context quality.** A 50-turn conversation isn't "more context." It's more noise. An agent that explored extensively to reach a conclusion isn't better-informed — it's carrying more residue. Length degrades performance independent of relevance (Du et al., 2025).
+**Confusing context length with context quality.** A 50-turn conversation isn't "more context." It's more noise. An agent that explored extensively to reach a conclusion isn't better-informed — it's carrying more residue. Length degrades performance independent of relevance.
 
 **Generic rules in CLAUDE.md.** "Write tests" or "follow SOLID" do nothing. The instruction has to be specific enough that a competent engineer who'd never seen this codebase could apply it. Anything less just wastes tokens and trains no behavior.
 

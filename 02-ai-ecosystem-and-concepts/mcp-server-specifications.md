@@ -111,9 +111,7 @@ npx -y @modelcontextprotocol/server-filesystem /path/to/project
 
 **Concept:** AI can run commands like `npm install`, `npm test`, or git operations. This is powerful but requires careful security configuration.
 
-```bash
-npx -y @modelcontextprotocol/server-bash
-```
+> There is no official terminal server in the `@modelcontextprotocol` registry. Terminal access requires a custom implementation or a vetted third-party package — check the [MCP server registry](https://github.com/modelcontextprotocol/servers) for current options before picking one.
 
 **Security Note:** In production, restrict which commands the AI can execute to prevent malicious operations.
 
@@ -179,17 +177,18 @@ docker run --rm -i ghcr.io/modelcontextprotocol/server-postgres \
 
 ---
 
-## 5. Claude Desktop Configuration
+## 5. Tool Configuration
 
-### Config File Locations
+### Claude Code
 
-| OS      | Path                                                   |
-| ------- | ------------------------------------------------------ |
-| macOS   | `~/Library/Application Support/Claude/mcp_config.json` |
-| Windows | `%APPDATA%/Claude/mcp_config.json`                     |
-| Linux   | `~/.config/Claude/mcp_config.json`                     |
+Claude Code reads MCP server config from `settings.json`. Two scopes:
 
-### Basic Configuration
+| Scope | Path | When to use |
+| ----- | ---- | ----------- |
+| User | `~/.claude/settings.json` | Servers you want available in every project |
+| Project | `.claude/settings.json` | Servers specific to this repo (commit this file) |
+
+Both use the same format:
 
 ```json
 {
@@ -201,19 +200,6 @@ docker run --rm -i ghcr.io/modelcontextprotocol/server-postgres \
         "@modelcontextprotocol/server-filesystem",
         "/path/to/your/project"
       ]
-    }
-  }
-}
-```
-
-### Multiple Servers
-
-```json
-{
-  "mcpServers": {
-    "filesystem": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/workspace"]
     },
     "github": {
       "command": "npx",
@@ -225,6 +211,20 @@ docker run --rm -i ghcr.io/modelcontextprotocol/server-postgres \
   }
 }
 ```
+
+Project-level config is the right default for most work — it keeps the server list close to the codebase and makes onboarding straightforward.
+
+### Claude Desktop
+
+Config file locations:
+
+| OS      | Path                                                                   |
+| ------- | ---------------------------------------------------------------------- |
+| macOS   | `~/Library/Application Support/Claude/claude_desktop_config.json`     |
+| Windows | `%APPDATA%\Claude\claude_desktop_config.json`                          |
+| Linux   | `~/.config/Claude/claude_desktop_config.json`                          |
+
+The `"mcpServers"` format is identical to Claude Code.
 
 ---
 
@@ -258,7 +258,7 @@ Add your config to `.gitignore`:
 
 ```
 # .gitignore
-*mcp_config.json
+claude_desktop_config.json
 .env.local
 ```
 
@@ -290,9 +290,7 @@ npx -y @modelcontextprotocol/server-filesystem . --help
 
 ### Checking Connection
 
-1. Open Claude Desktop
-2. CheckSettings → MCP Servers
-3. Look for green indicator (connected)
+In Claude Code, run `/mcp` inside a session — it lists all configured servers and their connection status. Alternatively, `claude mcp list` from the terminal shows the same information outside a session.
 
 ### Common Issues
 
@@ -302,11 +300,3 @@ npx -y @modelcontextprotocol/server-filesystem . --help
 | Token error         | Verify environment variable      |
 | Permission denied   | Check file/directory permissions |
 | Timeout             | Increase timeout in config       |
-
----
-
-## Cross-References
-
-- [Key Concepts](key-concepts.md) — MCP fundamentals
-- [AI Development Workflow](ai-development-workflow.md) — Integration lifecycle
-- [Agent Orchestration with Playwright](agent-orchestration-playwright.md) — Orchestration

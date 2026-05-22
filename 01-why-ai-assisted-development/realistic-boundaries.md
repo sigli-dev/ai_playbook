@@ -45,11 +45,3 @@ The developers who use AI most effectively have internalized this. They move qui
 The interesting parts of your work don't go away. Architecture, code review that actually matters, understanding how a system fits together, making calls that require knowing the context — that's still yours. The proposition isn't "AI does your job." It's "AI handles what a thoughtful colleague with unlimited time and no context would handle, and you handle everything that requires knowing the situation."
 
 That's a meaningful change in how the day is structured. Less time on the mechanical layer means more time and attention available for the parts that actually benefit from it.
-
----
-
-## Cross-References
-
-- [Company Position & Career Case](company-position-and-career-case.md)
-- [Anti-Patterns](../05-working-with-ai/anti-patterns.md)
-- [The Workflow and Guardrails](../05-working-with-ai/the-workflow-and-guardrails.md)

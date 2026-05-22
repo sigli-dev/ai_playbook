@@ -145,11 +145,3 @@ stateDiagram-v2
 ```
 
 **Cycle:** Plan → Act → Observe → Refine
-
----
-
-## Cross-References
-
-- [AI Tools Landscape](ai-tools-landscape.md)
-- [MCP Server Specifications](mcp-server-specifications.md)
-- [Appendix: Glossary](../appendix/glossary.md)

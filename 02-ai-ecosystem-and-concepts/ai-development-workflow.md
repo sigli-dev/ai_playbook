@@ -218,11 +218,3 @@ graph TD
 **Process:** Agent generates code → generates tests → runs via MCP → on failure: regenerate → on success: create PR.
 
 See [Agent Orchestration with Playwright](agent-orchestration-playwright.md) for details.
-
----
-
-## Cross-References
-
-- [AI Tools Landscape](ai-tools-landscape.md) — Tool selection
-- [Key Concepts](key-concepts.md) — Foundations
-- [MCP Server Specifications](mcp-server-specifications.md) — Setup details

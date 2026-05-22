@@ -16,7 +16,7 @@
 ### 2. Retrieval & Context Management
 
 - **RAG (Retrieval-Augmented Generation)**: A technique that gives an LLM access to external data (like your company’s private API docs) without retraining the model. It "looks up" relevant snippets and feeds them to the LLM to ground the answer in facts.
-- **MCP (Model Context Protocol)**: An open standard that allows AI assistants to securely connect to your local data (like your IDE, or local files) and remmote tools (GitHub, or Slack, Jira and DB). It’s essentially a "USB port" for AI agents to talk to your dev environment.
+- **MCP (Model Context Protocol)**: An open standard that allows AI assistants to securely connect to your local data (like your IDE, or local files) and remote tools (GitHub, or Slack, Jira and DB). It’s essentially a "USB port" for AI agents to talk to your dev environment.
 - **Vector Database**: A specialized database that stores data as "embeddings" (mathematical coordinates). This allows the AI to find code based on semantic meaning (e.g., finding "user login" logic) rather than just keyword matches.
 - **Knowledge Graph:** A data structure connecting information in a web of relationships, allowing AI to navigate complex datasets semantically.
 - **Semantic Search:** A method for finding information based on conceptual similarity and user intent rather than simple keyword matching.

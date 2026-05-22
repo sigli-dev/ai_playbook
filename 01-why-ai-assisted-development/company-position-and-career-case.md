@@ -48,11 +48,3 @@ Adopting this tooling isn't just a personal decision you're being asked to make 
 - **A community to learn from.** Colleagues who've already worked through specific use cases are reachable. Sharing practices is part of the expectation, not a bonus.
 
 The ask on your end: engage with the tooling deliberately, follow the security and client constraints in this playbook, and contribute back when you figure something out that others would benefit from knowing.
-
----
-
-## Cross-References
-
-- [Realistic Boundaries — Reducing Toil, Not Replacing Thought](realistic-boundaries.md)
-- [Company-Recommended Tools](../04-getting-started-and-tooling/company-recommended-tools.md)
-- [Anti-Patterns](../05-working-with-ai/anti-patterns.md)

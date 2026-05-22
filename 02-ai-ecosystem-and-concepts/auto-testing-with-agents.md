@@ -66,6 +66,8 @@ graph TD
 2. Determines cause (code bug vs test bug vs flaky)
 3. Applies fix or reports issue
 
+> This pattern exists in the ecosystem but is not a standard out-of-the-box feature. Implementing it requires custom tooling — a harness that feeds failure output to an agent, handles approval steps, and commits changes safely. Treat this as an architectural direction, not something you can enable today without significant setup work.
+
 ---
 
 ## 4. Quality Benchmarks
@@ -75,11 +77,3 @@ graph TD
 | Coverage       | >80%   |
 | Flakiness      | <1%    |
 | Execution time | <5 min |
-
----
-
-## Cross-References
-
-- [Code Generation Guide](code-generation-guide.md)
-- [CI/CD Integration](cicd-integration.md)
-- [Agent Orchestration with Playwright](agent-orchestration-playwright.md)
