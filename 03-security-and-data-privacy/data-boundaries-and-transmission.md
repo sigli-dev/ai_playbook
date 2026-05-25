@@ -1,12 +1,12 @@
 # Data Boundaries & Transmission
 
-## Data Classification for AI Usage
+## 🗂️ Data Classification for AI Usage
 
 Every piece of data you consider sharing with an AI tool falls into one of three categories. When in doubt, assume the stricter classification.
 
 > **No secrets. No client data. No identifiers. No exceptions.**
 
-### Allowed — Safe to Share
+### ✅ Allowed — Safe to Share
 
 These can be freely used in AI prompts:
 
@@ -17,7 +17,7 @@ These can be freely used in AI prompts:
 - Pseudocode
 - Error messages with sensitive parts removed
 
-### Restricted — Requires Approval
+### ⚠️ Restricted — Requires Approval
 
 These may be shared only with approved tools and explicit authorization:
 
@@ -27,7 +27,7 @@ These may be shared only with approved tools and explicit authorization:
 - Internal design documents
 - Configuration examples (sanitized)
 
-### Forbidden — Never Share
+### 🚫 Forbidden — Never Share
 
 These must never appear in any AI prompt, regardless of the tool:
 
@@ -39,7 +39,7 @@ These must never appear in any AI prompt, regardless of the tool:
 - Production logs containing real data
 - Contractual or NDA-protected materials
 
-## Data Flow & Retention
+## 🔁 Data Flow & Retention
 
 Understanding what happens to your data after you hit "send" is critical.
 
@@ -60,7 +60,7 @@ Developer → IDE Plugin → AI Vendor API → Model → Response
 
 **Treat every AI prompt as potentially persistent** unless the vendor's data processing agreement explicitly states otherwise.
 
-## GDPR & Legal Considerations
+## ⚖️ GDPR & Legal Considerations
 
 This is not a legal document, but developers need to understand the basics.
 
@@ -82,7 +82,7 @@ Sending personal data to an AI tool counts as data processing — even if you're
 
 > AI tools do not change GDPR obligations — they amplify them.
 
-## Shadow AI
+## 👻 Shadow AI
 
 ### What Is Shadow AI?
 

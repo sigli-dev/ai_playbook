@@ -8,7 +8,7 @@ Managing that pile — what goes in, what comes out, and when to reset — is th
 
 ---
 
-## Context engineering, context management — same thing?
+## 🤔 Context engineering, context management — same thing?
 
 Related, not identical. The terminology settled in June 2025, when Shopify's Tobi Lütke tweeted that "context engineering" described the core skill better than "prompt engineering," and Andrej Karpathy immediately amplified it, calling it "the delicate art and science of filling the context window with just the right information for the next step." LangChain's Harrison Chase offered a working definition around the same time: "building dynamic systems to provide the right information and tools in the right format such that the LLM can plausibly accomplish the task."
 
@@ -21,7 +21,7 @@ Most of this chapter is the day-to-day view. But they're the same skill at diffe
 
 ---
 
-## Why it got harder
+## 📈 Why it got harder
 
 Three things shifted in 2024–2025.
 
@@ -35,7 +35,7 @@ The net effect: the winning skill isn't writing a better prompt. It's keeping th
 
 ---
 
-## How context fails
+## 💥 How context fails
 
 Drew Breunig's [June 2025 post "How Long Contexts Fail"](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html) gives the cleanest taxonomy. Worth memorizing the names because you'll see them happen:
 
@@ -49,7 +49,7 @@ Everyone doing real agent work hits these. Naming them is the first step to fixi
 
 ---
 
-## What actually works
+## ✅ What actually works
 
 **CLAUDE.md / .cursorrules / AGENTS.md — do it, keep it short.**
 
@@ -93,7 +93,7 @@ When you do summarize, preserve the references you can re-expand later — file 
 
 ---
 
-## Pitfalls
+## ⚠️ Pitfalls
 
 The ones that actually catch people:
 
@@ -113,7 +113,7 @@ The ones that actually catch people:
 
 ---
 
-## Mental model to walk away with
+## 🧠 Mental model to walk away with
 
 Think of the context window like RAM: fixed size, fills up fast, contents determine behavior. Your job isn't to fill it. Your job is to keep what's relevant near the top and sweep out the rest.
 
@@ -123,7 +123,7 @@ See also: [Prompting](prompting.md) — the sister chapter. Everything here assu
 
 ---
 
-## Further reading
+## 📚 Further reading
 
 All 2025 and 2026, primary sources, roughly in order of usefulness:
 

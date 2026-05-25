@@ -8,7 +8,7 @@ So this isn't "master prompt engineering." It's the minimum useful mental model.
 
 ---
 
-## Context beats phrasing
+## 🎯 Context beats phrasing
 
 The biggest mistake people make is spending time on *how* to word something when the model just doesn't have enough *information* to do the job well.
 
@@ -20,7 +20,7 @@ Anthropic's own engineering team put it bluntly in their [2025 context engineeri
 
 ---
 
-## Things that actually work
+## ✅ Things that actually work
 
 **Show examples, not just instructions**
 
@@ -74,7 +74,7 @@ It's not magic syntax — the model just finds it easier to separate "background
 
 ---
 
-## When the output is bad
+## 🔧 When the output is bad
 
 Don't just resend the same prompt. That's rarely the fix. Usually the model either misunderstood the problem, made a reasonable guess that wasn't right for your context, or got lost in a long conversation.
 
@@ -89,7 +89,7 @@ One more thing from Karpathy's talk worth repeating: model choice matters more t
 
 ---
 
-## In agentic tools, prompting shifts
+## 🤖 In agentic tools, prompting shifts
 
 In Claude Code, Cursor, or anything that acts on your behalf — the game changes. You're not crafting a perfect one-shot message. You're:
 
@@ -101,7 +101,7 @@ That last one is where classic prompt thinking still matters. Your CLAUDE.md is 
 
 ---
 
-## Terminology you'll run into
+## 📖 Terminology you'll run into
 
 These come up in articles, docs, and team conversations. Worth knowing what they mean even if you don't think about them day-to-day:
 
@@ -113,7 +113,7 @@ These come up in articles, docs, and team conversations. Worth knowing what they
 
 ---
 
-## Tools worth knowing
+## 🧰 Tools worth knowing
 
 If you're writing prompts that get reused — agent instructions, CI bots, review automation — these help:
 
@@ -126,7 +126,7 @@ For one-off work in Claude Code or Cursor, none of this is necessary. For anythi
 
 ---
 
-## Further reading
+## 📚 Further reading
 
 Good starting points if you want to go deeper — all from 2025:
 

@@ -6,7 +6,7 @@ Anthropic published the spec in late 2024 and it got adopted fast. Claude, Curso
 
 ---
 
-## The actual problem it solves
+## ⚡ The actual problem it solves
 
 Before MCP, working with an agent on anything real meant a lot of manual fetching. Grab the Jira ticket, paste it. Run the query, paste the result. Pull the relevant code, paste that too. It works, but it breaks down fast on multi-step tasks — by the time you've assembled enough context, you've spent more time than you saved.
 
@@ -16,7 +16,7 @@ The other thing it unlocks is feedback loops. An agent that can only write code 
 
 ---
 
-## Tools worth knowing about
+## 🔌 Tools worth knowing about
 
 There are hundreds of MCP servers at this point. These five give you a sense of the range.
 
@@ -61,7 +61,7 @@ Practical: works better scoped to a specific page or component. Pointing it at a
 
 ---
 
-## Finding servers
+## 🔍 Finding servers
 
 No single authoritative registry, but these are the places people actually look:
 
@@ -73,7 +73,7 @@ Most community servers are small and open source. Before running one: skim the c
 
 ---
 
-## Building your own
+## 🔨 Building your own
 
 The barrier is lower than it sounds. An MCP server is a process that speaks the MCP protocol over stdio or HTTP. If you've built a REST API, the concepts are familiar — you're just exposing functions instead of endpoints.
 
@@ -110,7 +110,7 @@ That's the whole shape of it. Add more `server.tool()` calls for more capabiliti
 
 ---
 
-## Building MCP for clients
+## 🤝 Building MCP for clients
 
 Worth flagging as an option when you're scoping integrations: instead of building a custom chatbot UI, you can build an MCP server that exposes your product's functionality and let clients use it from whatever AI tool they're already in.
 
@@ -120,7 +120,7 @@ It's not the right answer every time, but it's worth having in the options.
 
 ---
 
-## Gotchas
+## ⚠️ Gotchas
 
 **Permissions creep.** Every server you add expands what the agent can touch. Add them for tasks you actually have, not because they sound useful.
 

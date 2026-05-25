@@ -4,7 +4,7 @@ These are the habits that make AI-assisted development worse, not better. Some o
 
 ---
 
-## Merging code you didn't read
+## 🚨 Merging code you didn't read
 
 The most common one, and the one with the highest blast radius.
 
@@ -14,7 +14,7 @@ You're still the one who hits merge. Read it like you'd read a PR from a junior 
 
 ---
 
-## Looping on bad output without stopping to think
+## 🔄 Looping on bad output without stopping to think
 
 You ask for something, it's wrong, you say "that's not right, try again." Still wrong. You rephrase. Still wrong. Twenty minutes later you're deep in a conversation that's produced nothing usable.
 
@@ -24,7 +24,7 @@ The answers are usually: no, yes, and yes. Start fresh with a smaller, clearer a
 
 ---
 
-## Dumping your entire codebase as context
+## 🗑️ Dumping your entire codebase as context
 
 More context doesn't automatically mean better answers. Paste ten files when two are relevant and the model has to figure out which parts matter — it doesn't always get that right. You'll get answers that are technically consistent with everything you pasted but miss the actual point.
 
@@ -32,7 +32,7 @@ Focused context works better: the specific file, the specific function, the sche
 
 ---
 
-## Expecting AI to just "get" your frontend
+## 🖼️ Expecting AI to just "get" your frontend
 
 This one catches people off guard. You ask an agent to build a component, it writes reasonable-looking React, you run it, and something's just... off. The layout breaks at a certain viewport. The hover state doesn't work. The spacing is wrong. The agent has no idea, because **it can't see the browser**.
 
@@ -46,7 +46,7 @@ In practice: use AI heavily for logic, state management, API integration — the
 
 ---
 
-## Using AI as a source of truth
+## 🎯 Using AI as a source of truth
 
 Models are bad at being authoritative on:
 
@@ -61,7 +61,7 @@ Use it to reason, explain, and generate. Verify facts elsewhere.
 
 ---
 
-## Letting an agent run too long unsupervised
+## 🕹️ Letting an agent run too long unsupervised
 
 Agentic tools can do a lot autonomously. That's the point. But there's a failure mode where you hand off a big task, go make coffee, and come back to find the agent made a bunch of decisions you didn't agree to — refactored things you didn't ask to refactor, made architectural choices you would've pushed back on, or just went confidently in the wrong direction for 15 minutes.
 
@@ -71,7 +71,7 @@ As you work with a specific tool more, you get a feel for where it can go solo a
 
 ---
 
-## Offloading architectural decisions
+## 🏗️ Offloading architectural decisions
 
 AI is good at implementing things. It's less reliable for decisions about *what* to build and *how* it fits together — especially when those decisions depend on your specific team, codebase history, and constraints the model has no visibility into.
 
@@ -81,7 +81,7 @@ Use it as a sounding board. Bring your own context. Push back when the suggestio
 
 ---
 
-## Not questioning suspiciously clean output
+## 🪄 Not questioning suspiciously clean output
 
 If you ask about something genuinely complex and the answer comes back neat and tidy and complete, be a little skeptical. Either the problem is simpler than you thought (definitely possible), or the model glossed over something hard.
 
@@ -89,7 +89,7 @@ Ask it to walk through the reasoning. Look for the part where it hand-waves. Har
 
 ---
 
-## Skill atrophy
+## 📉 Skill atrophy
 
 This one moves slowly and is easy to miss until it isn't.
 

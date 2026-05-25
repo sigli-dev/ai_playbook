@@ -1,4 +1,4 @@
-# Section 3 — Security & Data Privacy
+# 🔒 Section 3 — Security & Data Privacy
 
 > "AI is powerful — but it is still an external system. Treat it like one."
 
@@ -37,18 +37,18 @@ A useful gut check:
 
 Use this as a mental checklist every time you work with AI tools.
 
-### Before Using AI
+### 📋 Before Using AI
 
 - [ ] Is the data I'm sharing public or properly sanitized?
 - [ ] Is this an approved tool?
 - [ ] Am I including any secrets, credentials, or identifiers?
 
-### After Receiving AI Output
+### 🔍 After Receiving AI Output
 
 - [ ] Did I review the output line by line?
 - [ ] Did I verify security assumptions?
 - [ ] Does it comply with client policy?
 
-### If Unsure
+### ❓ If Unsure
 
 **Stop and ask.** There is no penalty for checking — only for guessing wrong.

@@ -6,7 +6,7 @@ Understanding that distinction clearly is more useful than any list of dos and d
 
 ---
 
-## The Mechanical Layer — Toil
+## ⚙️ The Mechanical Layer — Toil
 
 Toil is the mechanical work. You know what needs to happen — it just takes time to do it.
 
@@ -18,7 +18,7 @@ AI handles this layer well. Not perfectly — the output needs reviewing — but
 
 ---
 
-## The Judgment Layer — Thought
+## 🧠 The Judgment Layer — Thought
 
 Judgment is the work where the right answer depends on knowing your specific situation.
 
@@ -30,7 +30,7 @@ The model doesn't have any of that. It generates answers that are correct for so
 
 ---
 
-## Why the Distinction Matters
+## ⚡ Why the Distinction Matters
 
 The failure mode isn't using AI too much. It's conflating the two layers — treating generation as if it includes judgment.
 
@@ -40,7 +40,7 @@ The developers who use AI most effectively have internalized this. They move qui
 
 ---
 
-## What This Means in Practice
+## 🎯 What This Means in Practice
 
 The interesting parts of your work don't go away. Architecture, code review that actually matters, understanding how a system fits together, making calls that require knowing the context — that's still yours. The proposition isn't "AI does your job." It's "AI handles what a thoughtful colleague with unlimited time and no context would handle, and you handle everything that requires knowing the situation."
 

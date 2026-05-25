@@ -4,7 +4,7 @@ AI-generated code is not neutral. It can look correct, pass a quick review, and 
 
 > **AI-generated code is untrusted input.** Treat it accordingly.
 
-## Security Risks
+## 🛡️ Security Risks
 
 AI models frequently generate code with the following issues:
 
@@ -17,7 +17,7 @@ AI models frequently generate code with the following issues:
 
 These are not edge cases. They are common patterns in AI output because training data contains both good and bad examples, and the model does not distinguish between them with the same judgment a security-aware developer would.
 
-## IP & Copyright Risks
+## ©️ IP & Copyright Risks
 
 AI-generated code carries intellectual property considerations that are still evolving legally.
 
@@ -40,7 +40,7 @@ In practice:
 - **Refactor to your standards** — adapt generated code to match project conventions
 - **Flag large generated blocks** in code review so reviewers know the origin
 
-## Mandatory Human Review
+## 👁️ Mandatory Human Review
 
 Every piece of AI-generated code that enters the codebase must pass human review. This is not optional.
 

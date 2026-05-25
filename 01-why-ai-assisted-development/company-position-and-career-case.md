@@ -2,7 +2,7 @@
 
 ---
 
-## The Company's Bet
+## 🏢 The Company's Bet
 
 Sigli is investing in AI adoption because the market is already moving.
 
@@ -12,7 +12,7 @@ The company's response is a structured adoption initiative — not a one-time pu
 
 ---
 
-## What's Actually in It for You
+## 💼 What's Actually in It for You
 
 The competitive argument above is real, but it's not the most important one for day-to-day work. The more relevant question is: what does this change about how you work, and is it worth the investment of actually learning it?
 
@@ -30,7 +30,7 @@ What actually changes:
 
 ---
 
-## The Career Argument
+## 📈 The Career Argument
 
 The risk isn't AI replacing developers. The risk is developers who use AI effectively outcompeting developers who don't — for the same roles.
 
@@ -40,7 +40,7 @@ The developers who get the most out of it aren't the ones who outsource the most
 
 ---
 
-## What the Company Is Committing To
+## 🤝 What the Company Is Committing To
 
 Adopting this tooling isn't just a personal decision you're being asked to make — the company is making specific commitments in parallel:
 
