@@ -152,11 +152,3 @@ jobs:
       sleep 10
     done
 ```
-
----
-
-## Cross-References
-
-- [Auto Testing with Agents](auto-testing-with-agents.md)
-- [Agent Orchestration with Playwright](agent-orchestration-playwright.md)
-- [AI Development Workflow](ai-development-workflow.md)

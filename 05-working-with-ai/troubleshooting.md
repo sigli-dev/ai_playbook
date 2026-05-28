@@ -4,7 +4,7 @@ Working with AI goes sideways in a handful of predictable ways. The agent spins 
 
 ---
 
-## The agent is busy but going nowhere
+## 🌀 The agent is busy but going nowhere
 
 This one's easy to miss because it *looks* like progress. The agent is running, making calls, producing output. It's just not doing anything you asked for.
 
@@ -23,7 +23,7 @@ When it happens: interrupt it. Look at what it *actually did*, not what it says 
 
 ---
 
-## The model told you something wrong and seemed completely sure
+## 😶 The model told you something wrong and seemed completely sure
 
 Here's the uncomfortable part: confident delivery tells you nothing about whether the answer is right.
 
@@ -43,7 +43,7 @@ What actually works for checking:
 
 ---
 
-## You pushed back and it immediately changed its answer
+## 🪞 You pushed back and it immediately changed its answer
 
 This is sycophancy, and it's worth understanding because it actively undermines your ability to use AI as a thinking tool.
 
@@ -65,7 +65,7 @@ For anything genuinely important: start a fresh conversation and ask the same qu
 
 ---
 
-## You think the model is wrong and it won't change its mind
+## 🤺 You think the model is wrong and it won't change its mind
 
 The other direction is less common but it happens — you push back, you're pretty sure you're right, and the model keeps insisting.
 
@@ -79,7 +79,7 @@ And if it's been stuck in a position since early in the conversation, start fres
 
 ---
 
-## When to just start over
+## 🔁 When to just start over
 
 Honestly, starting a fresh conversation is underrated as a troubleshooting move. People resist it because it feels like admitting defeat, but long conversations compound problems. The model is working with everything that came before — including your failed attempts, the wrong framing you started with, and any misunderstandings that never got corrected.
 

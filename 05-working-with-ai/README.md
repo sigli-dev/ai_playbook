@@ -1,9 +1,10 @@
-# Section 5 — Working with AI
+# 💡 Section 5 — Working with AI
 
-1. [The Workflow & Guardrails](the-workflow-and-guardrails.md)
-2. [Prompting](prompting.md)
-3. [Cases & Stories](cases-and-stories/README.md)
-4. [Troubleshooting](troubleshooting.md)
-5. [Context Management](context-management.md)
-6. [MCP in Practice](mcp-in-practice.md)
-7. [Anti-Patterns](anti-patterns.md)
+The day-to-day practice. How to prompt, how to manage context, what to do when things go sideways, and the habits that quietly make things worse.
+
+1. [Prompting](prompting.md)
+2. [Context Management](context-management.md)
+3. [MCP in Practice](mcp-in-practice.md)
+4. [Anti-Patterns](anti-patterns.md)
+5. [Troubleshooting](troubleshooting.md)
+6. [Cases & Stories](cases-and-stories/README.md)

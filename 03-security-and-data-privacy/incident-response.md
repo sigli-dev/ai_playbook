@@ -2,7 +2,7 @@
 
 Working with AI tools requires careful judgment. Every prompt you send, every piece of data you share — these are decisions that carry real consequences. This section is not about blame, but it is about responsibility. When something goes wrong, what matters most is that you recognize it, report it, and help fix it.
 
-## Think Before You Act
+## 🤔 Think Before You Act
 
 Most incidents are preventable. Before sending a prompt or sharing data with an AI tool, ask yourself:
 
@@ -13,7 +13,7 @@ Most incidents are preventable. Before sending a prompt or sharing data with an 
 
 If the answer to any of these gives you pause — stop and reconsider. A few seconds of thought can prevent hours of incident response.
 
-## What Counts as an Incident
+## 🚨 What Counts as an Incident
 
 Any of the following should be treated as a security incident:
 
@@ -24,7 +24,7 @@ Any of the following should be treated as a security incident:
 
 If you're not sure whether something qualifies — report it anyway. False alarms are always better than missed incidents.
 
-## What to Do
+## 🔥 What to Do
 
 1. **Stop using the tool immediately** — do not continue the session or try to "fix" it in-place
 2. **Do not delete evidence** — keep the conversation, prompt history, or screenshots intact
@@ -34,7 +34,7 @@ If you're not sure whether something qualifies — report it anyway. False alarm
 
 Speed matters. The faster an incident is reported, the smaller its impact.
 
-## No Blame — But Full Accountability
+## 🤝 No Blame — But Full Accountability
 
 This is important and worth stating clearly:
 
@@ -61,7 +61,7 @@ AI tools are new to most teams. Experimentation is expected and encouraged — b
 
 Leadership commits to treating every report as a chance to improve processes — not as a reason to restrict access or single someone out. In return, every team member commits to exercising good judgment and taking the guidelines seriously.
 
-## Why This Matters — Real-World Incidents
+## 📰 Why This Matters — Real-World Incidents
 
 These are not hypothetical scenarios. Major companies have already faced serious consequences from careless AI tool usage.
 
@@ -99,7 +99,7 @@ Security researchers discovered that Microsoft Copilot and Bing's caching mechan
 
 > These incidents happened at some of the most well-resourced companies in the world. The common thread is not malicious intent — it is a moment of carelessness, a reasonable-seeming shortcut, or a misunderstanding of how these tools handle data. That is exactly why thinking twice matters.
 
-## After an Incident
+## 🔄 After an Incident
 
 Once the immediate response is complete:
 

@@ -8,7 +8,7 @@ Understanding the AI tool landscape is essential for modern software engineers. 
 
 AI tools are categorized by their **autonomy level**—how independently they can execute tasks versus requiring human direction.
 
-### Tier 1: The Guardians
+### 🛡️ Tier 1: The Guardians
 
 Deterministic tools that enforce pre-defined rules without probabilistic reasoning.
 
@@ -19,7 +19,7 @@ Deterministic tools that enforce pre-defined rules without probabilistic reasoni
 
 These tools are your baseline—every project should have Tier 1 tooling. They catch what humans miss and enforce consistency across teams.
 
-### Tier 2: The Co-Pilots
+### 🧑‍✈️ Tier 2: The Co-Pilots
 
 IDE-integrated tools that provide probabilistic suggestions based on your context.
 
@@ -30,7 +30,7 @@ IDE-integrated tools that provide probabilistic suggestions based on your contex
 
 Co-pilots increase velocity on boilerplate but require your judgment. You are responsible for every character you accept.
 
-### Tier 3: The Orchestrators
+### 🎛️ Tier 3: The Orchestrators
 
 Agentic tools that execute high-level plans across your entire repository.
 
@@ -51,7 +51,7 @@ graph TD
 
 Your role shifts from "Editor" to "Tech Lead"—you define intent, the agent executes.
 
-### Tier 4: The Reasoners
+### 🧮 Tier 4: The Reasoners
 
 Models that use analytical thinking, not just fast token prediction.
 
@@ -62,7 +62,7 @@ Models that use analytical thinking, not just fast token prediction.
 
 > **Key Insight:** Reasoners show their work—you can audit their reasoning before accepting outputs.
 
-### Tier 5: Physical AI
+### 🤖 Tier 5: Physical AI
 
 AI that interacts with physical systems (robotics, autonomous vehicles). Typically outside software engineering scope.
 
@@ -127,11 +127,3 @@ Your AI tool usage should evolve with your career:
 2. **Configure linting:** ESLint with recommended rules
 3. **Experiment with Orchestrators:** Try Cursor Composer for multi-file tasks
 4. **Review outputs:** Always verify AI-generated code before committing
-
----
-
-## Cross-References
-
-- [Key Concepts](key-concepts.md) — MCP, tokens, context windows
-- [AI Development Workflow](ai-development-workflow.md) — Integration across lifecycle
-- [Appendix: Classification of AI Tools](../appendix/classification-of-ai-tools.md) — Detailed tier comparisons

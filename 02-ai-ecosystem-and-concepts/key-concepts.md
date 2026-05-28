@@ -4,7 +4,7 @@ Understanding these foundational concepts is essential for effective AI-assisted
 
 ---
 
-## 1. Tokens
+## 🔤 1. Tokens
 
 Tokens are the basic units of text that LLMs process.
 
@@ -12,7 +12,7 @@ Tokens are the basic units of text that LLMs process.
 - API pricing is per 1M tokens
 - Token limits vary by model
 
-**Quick Reference:**
+**Quick Reference** _(as of late 2024 — models update frequently)_:
 | Model | Max Input | Max Output |
 |-------|-----------|------------|
 | GPT-4o | 128K | 16K |
@@ -21,7 +21,7 @@ Tokens are the basic units of text that LLMs process.
 
 ---
 
-## 2. Context Window
+## 🪟 2. Context Window
 
 The **context window** is the "RAM" of the AI—it defines how much information can be processed at once.
 
@@ -38,7 +38,7 @@ graph LR
 
 ---
 
-## 3. Model Context Protocol (MCP)
+## 🔌 3. Model Context Protocol (MCP)
 
 MCP is an open standard that connects AI assistants to external tools—essentially "USB for AI agents."
 
@@ -81,7 +81,7 @@ graph TD
 
 ---
 
-## 4. RAG (Retrieval-Augmented Generation)
+## 🔍 4. RAG (Retrieval-Augmented Generation)
 
 RAG gives LLMs access to external knowledge by "looking up" relevant information to ground responses.
 
@@ -101,7 +101,7 @@ graph TD
 
 ---
 
-## 5. Prompt Engineering Techniques
+## ✍️ 5. Prompt Engineering Techniques
 
 ### Chain of Thought (CoT)
 
@@ -131,7 +131,7 @@ Convert: processUserAccountData
 
 ---
 
-## 6. Agentic Loop
+## 🔄 6. Agentic Loop
 
 ```mermaid
 stateDiagram-v2
@@ -145,11 +145,3 @@ stateDiagram-v2
 ```
 
 **Cycle:** Plan → Act → Observe → Refine
-
----
-
-## Cross-References
-
-- [AI Tools Landscape](ai-tools-landscape.md)
-- [MCP Server Specifications](mcp-server-specifications.md)
-- [Appendix: Glossary](../appendix/glossary.md)

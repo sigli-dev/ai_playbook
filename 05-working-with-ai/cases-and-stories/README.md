@@ -1,4 +1,4 @@
-# Cases & Stories
+# 📖 Cases & Stories
 
 Real experiences from Sigli developers using AI in their work.
 
